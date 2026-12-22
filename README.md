@@ -76,6 +76,7 @@ npx mxwarden-spec --header-file raw_email.eml --json
 
 ## 3. RFC & Troubleshooting Reference Specifications (`docs/`)
 
+- **[40 Most Asked SPF, DKIM, DMARC, BIMI & SMTP 550 Questions (Direct 50-Word Answer Reference)](./docs/40-email-auth-spf-dmarc-bounce-faq.md)** · **[Official MCP Registry Manifest (`server.json`)](./server.json)**
 - [RFC 7208 SPF 10-DNS-Lookup PermError & Void-Lookup Specification](./docs/spf-10-lookup-permerror-rfc7208.md)
 - [RFC 7489 DMARC Identifier Alignment & SMTP 550 Error Reference](./docs/dmarc-alignment-and-550-errors.md)
 - [BIMI SVG Tiny 1.2 PS, MTA-STS (RFC 8461) & Parked-Domain Lockdown Spec](./docs/bimi-svg-tiny-ps-and-mta-sts-spec.md)
@@ -85,7 +86,8 @@ npx mxwarden-spec --header-file raw_email.eml --json
 ## 4. Live Web Diagnostics, Official Add-ons & Free Browser-Local Utilities (16 Languages)
 
 Need zero-body disposable SMTP test inboxes (in-RAM DKIM `bh=` verification discarded in `0ms`), passive RUA custom DKIM selector & shadow-subdomain discovery, actionable RFC 8460 TLS-RPT prescriptions, automatic 15-minute Anycast CIDR-tree SPF compression, 50-domain parked lockdown (BIND / Terraform), or flat-rate unlimited-volume DMARC monitoring with white-label MSP PDF reports?
-- [MXWarden 1-Second Recursive Scanner, Zero-Body Test Inbox & Header X-Ray](https://mxwarden.com/)
+- [MXWarden Authoritative Recursive Scanner, Zero-Body Test Inbox & Header X-Ray](https://mxwarden.com/)
+- [Bulk 50-Domain SPF/DMARC Checker](https://mxwarden.com/tools/bulk-spf-dmarc-checker) · [Remote MCP Server (`POST /mcp`)](https://mxwarden.com/tools/mcp-server)
 - [MXWarden DNS Auditor for Google Sheets (Google Workspace Marketplace)](https://workspace.google.com/marketplace/app/mxwarden_dns_auditor/38699287890)
 - [MXWarden Firefox Add-on (Mozilla AMO)](https://addons.mozilla.org/en-US/firefox/addon/mxwarden-spf-dmarc-email-auth/)
 - [MXWarden Microsoft Edge Extension](https://microsoftedge.microsoft.com/addons/detail/mfffbefmocebnlgihbciiphbahclagfh)

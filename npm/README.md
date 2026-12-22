@@ -42,7 +42,8 @@ jobs:
 
 ## Live Web Diagnostics & Free Browser Utilities
 Need automatic 15-minute CIDR-tree SPF compression, 3-Bucket DMARC RUA triage, Hosted MTA-STS, or browser-local BIMI SVG Tiny 1.2 PS conversion?
-- [MXWarden 1-Second Recursive Scanner & Header X-Ray](https://mxwarden.com/)
+- [MXWarden Authoritative Recursive Scanner & Header X-Ray](https://mxwarden.com/)
+- [Bulk 50-Domain SPF/DMARC Checker](https://mxwarden.com/tools/bulk-spf-dmarc-checker) · [Remote MCP Server (`POST /mcp`)](https://mxwarden.com/tools/mcp-server)
 - [Free Browser-Local BIMI SVG Tiny 1.2 PS Converter](https://mxwarden.com/tools/bimi-svg-tiny-ps-converter)
 - [Free Browser-Local DMARC XML / .GZ / .ZIP Reader](https://mxwarden.com/tools/dmarc-xml-report-reader)
 - [Complete Technical Specification (`/llms-full.txt`)](https://mxwarden.com/llms-full.txt)
