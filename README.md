@@ -6,7 +6,11 @@
 [![Google Workspace](https://img.shields.io/badge/Google%20Workspace-Live-4285F4.svg)](https://workspace.google.com/marketplace/app/mxwarden_dns_auditor/38699287890)
 [![Firefox Add-on](https://img.shields.io/badge/Firefox%20AMO-v1.1.0%20Live-FF7139.svg)](https://addons.mozilla.org/en-US/firefox/addon/mxwarden-spf-dmarc-email-auth/)
 [![Edge Add-on](https://img.shields.io/badge/Edge%20Add--ons-Live-0078D7.svg)](https://microsoftedge.microsoft.com/addons/detail/mfffbefmocebnlgihbciiphbahclagfh)
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.lerenhuan-hash/mxwarden/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.lerenhuan-hash/mxwarden)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+> **Free Enterprise Download (Zero Signup, Zero Macros):**
+> - **[Multi-Domain SPF, DMARC, DKIM & MTA-STS DNS Audit Workbook (.xlsx, 50 Domain Slots, 106 Live Formulas)](./templates/MXWarden-Multi-Domain-SPF-DMARC-Audit-Template.xlsx)** — Auto-flags RFC 7208 SPF `>10` lookup `PermError`s and tracks portfolio-wide DMARC enforcement readiness for PCI DSS v4.0.1 Req. 5.4.1.
 
 Prevent accidental corporate email outages in CI/CD before a new SaaS `include:` pushes your domain past RFC 7208's 10-DNS-lookup `PermError` ceiling, pre-flight proposed SPF records in Terraform/DNSControl PRs **with zero API keys**, or diagnose `SPF/DKIM Auth PASS + Alignment FAIL` header traps offline.
 
@@ -32,7 +36,7 @@ jobs:
   audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: lerenhuan-hash/mxwarden-spec@v1.2.0
+      - uses: lerenhuan-hash/mxwarden-spec@v1.2.1
         with:
           domains: "example.com mail.example.com"
           max-lookups: "9"
@@ -41,7 +45,7 @@ jobs:
 
 ### Pre-Flight Proposed SPF Record (Terraform / DNSControl / octoDNS PRs)
 ```yaml
-      - uses: lerenhuan-hash/mxwarden-spec@v1.2.0
+      - uses: lerenhuan-hash/mxwarden-spec@v1.2.1
         with:
           spf-record: "v=spf1 include:_spf.google.com include:sendgrid.net ~all"
           max-lookups: "9"
@@ -50,7 +54,7 @@ jobs:
 ### Offline Email Header Alignment Audit
 ```yaml
       - uses: actions/checkout@v4
-      - uses: lerenhuan-hash/mxwarden-spec@v1.2.0
+      - uses: lerenhuan-hash/mxwarden-spec@v1.2.1
         with:
           header-file: "examples/sample_aligned_header.eml"
 ```
