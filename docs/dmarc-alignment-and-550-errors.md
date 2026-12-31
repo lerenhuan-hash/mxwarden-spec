@@ -51,5 +51,6 @@ Authentication-Results: mx.google.com;
 - **Interactive Browser-Local Tools (Zero Upload)**:
   - [SMTP 550 Bounce & Error Decoder](https://mxwarden.com/tools/smtp-bounce-error-decoder)
   - [Browser-Local DMARC `.xml` / `.xml.gz` / `.zip` Report Reader](https://mxwarden.com/tools/dmarc-xml-report-reader)
-  - [Klaviyo & Shopify DMARC Alignment Guide](https://mxwarden.com/lp/fix-klaviyo-dmarc-alignment-shopify)
-  - [SendGrid Return-Path & DKIM Alignment Guide](https://mxwarden.com/lp/fix-sendgrid-dmarc-return-path-alignment)
+  - [Gmail `550 5.7.26` Unauthenticated Email Rejected Guide](https://mxwarden.com/errors/gmail-550-5-7-26) · [Outlook `550 5.7.515`](https://mxwarden.com/errors/outlook-550-5-7-515)
+  - [Klaviyo & Shopify DMARC Alignment Guide](https://mxwarden.com/providers/klaviyo)
+  - [SendGrid Return-Path & DKIM Alignment Guide](https://mxwarden.com/providers/sendgrid)

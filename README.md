@@ -95,12 +95,12 @@ Need zero-body disposable SMTP test inboxes (in-RAM DKIM `bh=` verification disc
 - [Free Browser-Local DMARC `.xml`/`.gz`/`.zip` Report Reader](https://mxwarden.com/tools/dmarc-xml-report-reader)
 - [Free SMTP 550 Bounce Error Decoder](https://mxwarden.com/tools/smtp-bounce-error-decoder)
 - [Free Bulk Parked-Domain Anti-Spoofing Lockdown Generator (BIND & Terraform)](https://mxwarden.com/tools/parked-domain-lockdown-generator)
-- [Fix Gmail `550 5.7.26` Unauthenticated Email Rejected](https://mxwarden.com/lp/fix-gmail-550-5-7-26-unauthenticated-email-rejected)
-- [Fix SendGrid DMARC Return-Path & DKIM Alignment](https://mxwarden.com/lp/fix-sendgrid-dmarc-return-path-alignment)
+- [Fix Gmail `550 5.7.26` Unauthenticated Email Rejected](https://mxwarden.com/errors/gmail-550-5-7-26) · [Outlook `550 5.7.515`](https://mxwarden.com/errors/outlook-550-5-7-515) · [Yahoo `554 5.7.9`](https://mxwarden.com/errors/yahoo-554-5-7-9)
+- [Google Workspace DMARC `p=reject` & 2048-Bit DKIM Guide](https://mxwarden.com/providers/google-workspace) · [Microsoft 365 Exchange Online](https://mxwarden.com/providers/microsoft-365)
+- [SendGrid Return-Path & DKIM Alignment](https://mxwarden.com/providers/sendgrid) · [Amazon SES](https://mxwarden.com/providers/amazon-ses) · [Klaviyo](https://mxwarden.com/providers/klaviyo) · [Mailgun](https://mxwarden.com/providers/mailgun)
+- [Cloudflare Email Routing SPF, DKIM & DMARC Forwarding Guide](https://mxwarden.com/providers/cloudflare-email-routing)
 - [Fix SPF `PermError` (Too Many DNS Lookups — RFC 7208 10-Lookup Ceiling)](https://mxwarden.com/lp/fix-spf-permerror-too-many-dns-lookups)
-- [Google Workspace DMARC `p=reject` & 2048-Bit DKIM Rollout Guide](https://mxwarden.com/lp/fix-google-workspace-dmarc-p-reject-guide)
-- [Cloudflare Email Routing SPF, DKIM & DMARC Forwarding Guide](https://mxwarden.com/lp/cloudflare-email-routing-spf-dkim-dmarc-forwarding)
-- [MSP & Agency Multi-Tenant White-Label DMARC Platform](https://mxwarden.com/lp/msp-agency-white-label-dmarc-platform)
+- [MSP & Agency Multi-Tenant White-Label DMARC Platform](https://mxwarden.com/lp/msp-agency-white-label-dmarc-platform) · [Plans & Pricing](https://mxwarden.com/pricing)
 - [Complete Technical Specification (`/llms-full.txt`)](https://mxwarden.com/llms-full.txt)
 
 ## License
